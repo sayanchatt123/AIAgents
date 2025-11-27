@@ -1,0 +1,30 @@
+{
+  "name": "aiagents-playwright",
+  "version": "1.0.0",
+  "description": "Playwright testing project for AIAgents",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --format-options '{\"headless\": false}'",
+    "test:ui": "playwright test --ui",
+    "test:debug": "cucumber-js --require-module ts-node/register --require 'step-definitions/**/*.ts' --format-options '{\"debug\": true}'",
+    "test:report": "playwright show-report",
+    "open:report": "start chrome playwright-report/index.html"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "e2e",
+    "bdd",
+    "cucumber"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.19.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
